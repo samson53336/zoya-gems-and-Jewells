@@ -1,0 +1,15 @@
+<%- include('partials/header') -%>
+
+<h1><%= title %></h1>
+
+<% if (cart.length > 0) { %>
+    <ul>
+        <% cart.forEach(item => { %>
+            <li><%= item.name %> - $<%= item.price %></li>
+        <% }); %>
+    </ul>
+<% } else { %>
+    <p>Your cart is empty.</p>
+<% } %>
+
+<%- include('partials/footer') -%>
